@@ -1,9 +1,4 @@
-# Conquering the Nodes Report
+Welcome to our project WIKI.
 
-## Team Formation
-
-## Responsibility of Team Member
-
-## Project Planning
-
+Kindly refers to the Page on the right-hand side for more information. 
 
