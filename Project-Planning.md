@@ -134,7 +134,8 @@ Project Planning
 </tr>
 </table>
 
-**Important date: **
+### Important Date:
+
 1. Week 9 - Interim assessments through wiki
 2. Week 12 - Interim assessments through wiki
 3. Week 14 - Final assessment (due on 23 June 2020)
