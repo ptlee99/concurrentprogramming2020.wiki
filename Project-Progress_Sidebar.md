@@ -1,1 +1,0 @@
-Every member will update their progress here.
