@@ -1,7 +1,14 @@
-**Project Progress Report**
--------------------------
-**Date: 15 May 2020 (Week 8 Progress)**
-**Progress:**
+# Project Progress Report
+### Date: **Week 7**
+Progress:
+
+1. Brainstorming with team members, understanding the question and requirement, plan the project, distribution of tasks.
+2. Arrange the date with Lee to have further discussion.
+
+***
+
+### Date: **Week 8**
+Progress:
 1. Discuss with Lee Peh Ting on the classes, methods and variables needed in the project.
 2. Research suitable data structure to use in the project.
 3. Discuss the Class Diagram with Lee Peh Ting such as the multiplicity and association.
