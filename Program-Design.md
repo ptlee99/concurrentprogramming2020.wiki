@@ -2,9 +2,11 @@ We have designed our program by using the Flow Chart and Class Diagram.
 
 ## Flow Chart
 ### Main Flow Chart
-The flow chart shows the logic of the driver class.
-![](https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/FlowChart.png)
+<p>The flow chart shows the logic of the driver class.</p>
+<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/FlowChart.png" width="50%">
+
 ### Thread Subprocess Flow Chart
-The Thread Subprocess shows the execution of the thread.
-![](https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/Thread%20Subprocess.png)
+<p>The Thread Subprocess shows the execution of the thread.</p>
+<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/Thread%20Subprocess.png" width="50%">
+
 ## Class Diagram
