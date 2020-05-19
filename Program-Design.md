@@ -11,3 +11,4 @@ We have designed our program by using the Flow Chart and Class Diagram.
 
 ## Class Diagram
 <p>The class diagram indicate how the program code designed. </p>
+<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/Game2.jpg" width="50%">
