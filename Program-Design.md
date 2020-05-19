@@ -7,6 +7,7 @@ We have designed our program by using the Flow Chart and Class Diagram.
 
 ### Thread Subprocess Flow Chart
 <p>The Thread Subprocess shows the execution of the thread.</p>
-<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/Thread%20Subprocess.png" width="60%">
+<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/Thread%20Subprocess.png" width="50%">
 
 ## Class Diagram
+<p>The class diagram indicate how the program code designed. </p>
