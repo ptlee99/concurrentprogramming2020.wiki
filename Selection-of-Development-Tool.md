@@ -1,4 +1,9 @@
-Development tool plays a significant role to build a software. In this assignment, we decide to use Java programming with the help of Apache NetBeans. Java is a programming language that implement several concepts include class-based and object-oriented. NetBeans is one of the popular integrated development environment for Java that is widely use among the programmers.
+<p style="text-align:justify;">Development tool plays a significant role to build a software. In this assignment, we decide to use Java programming with the help of Apache NetBeans. Java is a programming language that implement several concepts include class-based and object-oriented. NetBeans is one of the popular integrated development environment for Java that is widely use among the programmers.</p>
 
-![](https://camo.githubusercontent.com/5f90c377e2f36b006384208858ed580d48f17c4c/68747470733a2f2f6c6f676f732d646f776e6c6f61642e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031362f31302f4a6176615f6c6f676f5f69636f6e2e706e67)
-Besides, we also use Github to
+<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/java_icon.png" width="30%">
+<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/netbeans-logo.png" width="30%" style="margin:100px 0px">
+<p> </p>
+<p> </p>
+<p>Besides, we use GitHub to promote communication and share our progress. GitHub provides hosting for software development version control using Git.</p>
+
+<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/github_logo.png" width="20%" style="margin:100px 0px">
