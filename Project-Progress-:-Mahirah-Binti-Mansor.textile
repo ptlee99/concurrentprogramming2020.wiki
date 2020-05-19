@@ -1,9 +1,18 @@
 **Project Progress Report**
 -------------------------
-**Date: 15 May 2020**
+**Date: 15 May 2020 (Week 8 Progress)**
 **Progress:**
 1. Discuss with Lee Peh Ting on the classes, methods and variables needed in the project.
 2. Research suitable data structure to use in the project.
 3. Discuss the Class Diagram with Lee Peh Ting such as the multiplicity and association.
+
 **Issues encountered and solution:**
--
+
+**Issues:** 
+1. Difficulty in choosing a suitable data structure to store the points to the player
+2. HashSets upon research is not thread safe
+
+**Solutions:** 
+1. Discuss all the advantages and disadvantages of all the available data structures that can be used and choose the best
+2. Search the Internet on how to make HashSets thread safe
+
