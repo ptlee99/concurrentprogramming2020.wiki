@@ -28,6 +28,7 @@ Solutions:
 Progress: 
 1. Ying Shan and I discussed with other group member for the flowchart.
 2. We improve the flowchart after the discussion.
+3. Do feasible study on better GUI to implement on the game.
 
 Issues encountered and solution: 
 1. None
