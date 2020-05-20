@@ -40,4 +40,6 @@ Issue 2: Random
 - Random class can only create float between 0 to 1 (nextFloat)
 - Solution: Use Math.random()*(max-min)+min to set the boundary
 
-
+Issue 3: Long Float number
+- The randomly generated float number is too long, needs to round it into 2 decimal places.
+- Solution: Use DecimalFormat
