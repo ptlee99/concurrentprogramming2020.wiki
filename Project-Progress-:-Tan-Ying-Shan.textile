@@ -15,4 +15,4 @@ Issues encountered and solution:
 *Week 9*
 Progress:
 1. Improve the flowchart after discuss with other team members.
-
+2. Research for suitable methods to create the UI for this project.
