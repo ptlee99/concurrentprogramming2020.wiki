@@ -1,6 +1,6 @@
 Project Progress Report
 -------------------------
-### Week 8
+### Week 7
 Progress: 
 1. Set a meeting to discuss for the flowchart with Ying Shan.
 2. Ying Shan and I brainstorm for the flowchart. We tried to figure out what is the important steps that need to add in.
@@ -15,7 +15,7 @@ Solutions:
 
 ***
 
-### Week 9
+### Week 8
 Progress: 
 1. Ying Shan and I discussed with other group member for the flowchart.
 2. We improve the flowchart after the discussion.
