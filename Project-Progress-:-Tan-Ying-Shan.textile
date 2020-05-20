@@ -1,11 +1,18 @@
 Project Progress Report
--------------------------
-Date: 
+*Week 7*
 Progress:
-1.
-2.
-3.
+1. Brainstorming with other team members to understand the question, plan the project, and distribute the task.
+
+*Week 8*
+Progress:
+1. Discuss with Puong Huei on how to draw the flow chart.
+2. We plan to separate the threading process into a subprocess.
+
 Issues encountered and solution:
-1.
-2.
-3.
+1. Issue: Do not sure on how to show the threading process in the flowchart.
+   Solution: Separate the threading process into a subprocess and draw it in another flowchart.
+
+*Week 9*
+Progress:
+1. Improve the flowchart after discuss with other team members.
+
