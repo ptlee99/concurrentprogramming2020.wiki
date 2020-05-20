@@ -20,3 +20,7 @@ Progress:
 Issues encountered and solution:
 1. Lack of knowledge regarding the data structure. We have no idea which data structure should be used in the program. After research, we decided to use HashSet with synchronizing. 
 
+About HashSet:
+- no duplicate values
+- unorder collection
+- not thread-safe. Use synchronize concurrent access to HashSet in a multi-threaded environment. 
