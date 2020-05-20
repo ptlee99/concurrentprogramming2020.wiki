@@ -1,6 +1,6 @@
 Project Progress Report
 -------------------------------------------
-Date: **Week 7** 
+Week: **Week 7** 
 
 Progress:
 1. Brainstorming with team members, understanding the question and requirement, plan the project, distribution of tasks.
@@ -8,7 +8,7 @@ Progress:
 3. Arrange the date with Mahirah to have further discussion. 
 
 -----------------------------------------------------
-Date: **Week 8**
+Week: **Week 8**
 
 Progress:
 1. Discuss with Mahirah, derive the class, object, and variable needed in the program.
@@ -24,3 +24,20 @@ About HashSet:
 - no duplicate values
 - unorder collection
 - not thread-safe. Use synchronize concurrent access to HashSet in a multi-threaded environment. 
+
+-------------------------------------------------------------
+Week: **Week 9**
+
+Progress:
+1. Working on Points class.
+
+Issues encountered and solution:
+Issues 1: HashSet 
+- HashSet can only keep one data (e.g. integer/float) but we need to keep (x,y). 
+- Solution: Create own class (Coordinate) to keep value x and value y.
+
+Issue 2: Random 
+- Random class can only create float between 0 to 1 (nextFloat)
+- Solution: Use Math.random()*(max-min)+min to set the boundary
+
+
