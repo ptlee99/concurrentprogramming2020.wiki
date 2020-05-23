@@ -30,17 +30,19 @@ Week: **Week 9**
 
 Progress:
 1. Working on Points class.
+2. Complete for Points class.
+3. Scanner and generate random points in main program.
 
 Issues encountered and solution:
 Issues 1: HashSet 
 - HashSet can only keep one data (e.g. integer/float) but we need to keep (x,y). 
 - Solution: Create own class (Coordinate) to keep value x and value y.
-- Issues on overriding the equals() and hashcode() methods. This caused the same value still inserted into HashSet which it shouldn't.
-- Solution: Wrong logic in hashCode() method. 
+- overriding the equals() and hashCode() in HashSet
+- Solution: By reading the documentation regarding HashSet, the method hashCode() will always be loaded first to verify the variable's value. If the variable's value duplicated means the data may exist in the Set. The equals() method load to verify the value of the object. This is because hashCode() is verifying the object location not value. Benefit on fast searching. Thus, in the Coordinate class, the equals() method will verify value of X and Y. 
 
 Issue 2: Random 
 - Random class can only create float between 0 to 1 (nextFloat)
-- Solution: Use Math.random()*(max-min)+min to set the boundary
+- Solution: Use .nextFloat*MAX_X or MAX_Y. This can set the boundary of X and Y to ensure that the created point will not out from the Grid. However, in this case, we assume that X and Y always a positive value. 
 
 Issue 3: Long Float number
 - The randomly generated float number is too long, needs to round it into 2 decimal places.
