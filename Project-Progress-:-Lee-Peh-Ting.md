@@ -35,6 +35,8 @@ Issues encountered and solution:
 Issues 1: HashSet 
 - HashSet can only keep one data (e.g. integer/float) but we need to keep (x,y). 
 - Solution: Create own class (Coordinate) to keep value x and value y.
+- Issues on overriding the equals() and hashcode() methods. This caused the same value still inserted into HashSet which it shouldn't.
+- Solution: Wrong logic in hashCode() method. 
 
 Issue 2: Random 
 - Random class can only create float between 0 to 1 (nextFloat)
