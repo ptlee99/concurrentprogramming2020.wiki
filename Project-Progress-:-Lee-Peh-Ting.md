@@ -15,7 +15,7 @@ Progress:
 2. Research suitable data structure and technic to use in the project.
 3. Discuss the Class Diagram with Mahirah.
 4. Discuss and distribute the Class with Mahirah for coding. 
-5. Arrange the date for the next discussion with Mahirah.
+5. Draw the Class Diagram.
 
 Issues encountered and solution:
 1. Lack of knowledge regarding the data structure. We have no idea which data structure should be used in the program. After research, we decided to use HashSet with synchronizing. 
@@ -33,6 +33,7 @@ Progress:
 2. Complete for Points class.
 3. Scanner and generate random points in main program.
 4. Complete the GameTimer class.
+5. Update Class Diagram.
 
 Issues encountered and solution:
 Issues 1: HashSet 
