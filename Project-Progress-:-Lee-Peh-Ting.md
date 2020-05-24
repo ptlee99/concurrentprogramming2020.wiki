@@ -32,6 +32,7 @@ Progress:
 1. Working on Points class.
 2. Complete for Points class.
 3. Scanner and generate random points in main program.
+4. Complete the GameTimer class.
 
 Issues encountered and solution:
 Issues 1: HashSet 
