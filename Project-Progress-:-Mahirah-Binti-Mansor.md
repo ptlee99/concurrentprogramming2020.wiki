@@ -23,3 +23,28 @@ Progress:
 1. Discuss all the advantages and disadvantages of all the available data structures that can be used and choose the best
 2. Search the Internet on how to make HashSets thread safe
 
+
+***
+
+### Date: **Week 9**
+Progress:
+1. Worked on the Player class.
+2. Added a conditional statement to compare variable n and t in Game2 class (Driver class). 
+3. Added Player object in Game2 and Thread Pool to create a thread of players.
+4. Added a getter in the GameTimer class to get if the time is up or not.
+
+**Issues encountered and solution:**
+
+**Issues:** 
+1. Cannot stop the thread when the attempt is 20 and above
+2. Unable to determine if the coordinate points from the available hash set once the coordinate is taken.
+3. Multiple ConcurrentModificationException error during the execution of the code.
+4. Difficult to stop executing the code once the game time is up.
+5. Difficult to end the game when one thread finishes first.
+
+**Solutions:** 
+1. Separate the condition of the while loop; the attempt condition is in the while loop meanwhile the game time condition is added in the if statement inside the while loop.
+2. Use Iterator to loop through the coordinates and check the coordinates to the pointTaken set. If the coordinates cannot be added into the set, the player takes the point by adding it to their own playerPoints set.
+3. Add a try catch in the pickPoint method.
+4. Define a GameTimer object in the run method of Player and set up a getter to determine if the time is up in the GameTimer class and call the method in an if statement.
+5. Use Interrupt in the run method of the Player class.
