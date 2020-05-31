@@ -46,6 +46,11 @@ Issue 2: Random
 - Random class can only create float between 0 to 1 (nextFloat)
 - Solution: Use .nextFloat*MAX_X or MAX_Y. This can set the boundary of X and Y to ensure that the created point will not out from the Grid. However, in this case, we assume that X and Y always a positive value. 
 
-Issue 3: Long Float number
+Issue 3: Data Type for HashSet
+- HashSet only able to insert one single value into the set. However, coordinate needs the value for X and Y, which are two values.
+- Solution: Create a generic class Coordinate which holds two values (x, y).
+
+Issue 4: Long Float number
 - The randomly generated float number is too long, needs to round it into 2 decimal places.
 - Solution: 
+
