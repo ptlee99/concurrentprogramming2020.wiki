@@ -48,3 +48,17 @@ Progress:
 3. Add a try catch in the pickPoint method.
 4. Define a GameTimer object in the run method of Player and set up a getter to determine if the time is up in the GameTimer class and call the method in an if statement.
 5. Use Interrupt in the run method of the Player class.
+
+***
+### Date: **Week 10**
+Progress:
+1. Updated the Player class.
+2. Updated the Game2 class (Driver class). 
+
+**Issues encountered and solution:**
+
+**Issues:** 
+none
+
+**Solutions:** 
+none
