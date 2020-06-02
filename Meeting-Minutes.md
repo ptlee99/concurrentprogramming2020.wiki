@@ -35,3 +35,74 @@
 * Partially discuss program design
 
 Prepared by: Mahirah binti Mansor
+
+***
+
+**Meeting Minutes**
+
+<table>
+     <tr>
+          <th>Date</th>
+          <td>22/05/2020</td>
+     </tr>
+     <tr>
+          <th>Start Time</th>
+          <td>8.15 p.m.</td>
+     </tr>
+     <tr>
+          <th>End Time</th>
+          <td>9.55 p.m.</td>
+     </tr>
+     <tr>
+          <th>Venue</th>
+          <td>Microsoft Teams</td>
+     </tr>
+</table>
+
+**Participants:**
+* Lau Puong Huei
+* Lee Peh Ting
+* Tan Ying Shan
+* Mahirah binti Mansor
+
+**Agenda:**
+* Update the progress of each team members
+* Demo partially done code to all team members
+* Finalize the data structure used in the program
+
+Prepared by: Mahirah binti Mansor
+
+***
+**Meeting Minutes**
+
+<table>
+     <tr>
+          <th>Date</th>
+          <td>30/05/2020</td>
+     </tr>
+     <tr>
+          <th>Start Time</th>
+          <td>1.15 p.m.</td>
+     </tr>
+     <tr>
+          <th>End Time</th>
+          <td>1.50 p.m.</td>
+     </tr>
+     <tr>
+          <th>Venue</th>
+          <td>Microsoft Teams</td>
+     </tr>
+</table>
+
+**Participants:**
+* Lau Puong Huei
+* Lee Peh Ting
+* Tan Ying Shan
+* Mahirah binti Mansor
+
+**Agenda:**
+* Update the progress of each team members
+* Demo partially done code to all team members
+* Q&A about the code execution and flow
+
+Prepared by: Mahirah binti Mansor
