@@ -53,7 +53,8 @@ Progress:
 ### Date: **Week 10**
 Progress:
 1. Updated the Player class.
-2. Updated the Game2 class (Driver class). 
+2. Updated the Game2 class (Driver class).
+3. Demo the partially done code to all the team members to elicit feedback. 
 
 **Issues encountered and solution:**
 
