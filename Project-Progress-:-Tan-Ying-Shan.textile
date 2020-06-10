@@ -16,3 +16,20 @@ Issues encountered and solution:
 Progress:
 1. Improve the flowchart after discuss with other team members.
 2. Research for suitable methods to create the UI for this project.
+
+*Week 10*
+Progress:
+1. Research on how to use JavaFX.
+2. Trying to make some sample UI pages.
+
+Issues encountered and solution:
+1. Issue: Do not familiar with JavaFX
+   Solution: Search for tutorials online.
+
+*Week 11*
+Progress:
+1. Discuss with Puong Huei on the java application.
+2. Have a meeting with other members on the coding part for the project.
+
+*Week 12*
+Progress:
