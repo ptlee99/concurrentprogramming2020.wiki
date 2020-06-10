@@ -46,7 +46,7 @@ Issues encountered and solution:
 
 ### Week 11
 Progress: 
-1. We tired to create lines in GUI.
+1. We tried to create lines in GUI.
 2. We plan to create new window to draw the line after click the button.
 
 
