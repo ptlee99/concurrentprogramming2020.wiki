@@ -32,3 +32,35 @@ Progress:
 
 Issues encountered and solution: 
 1. None
+
+***
+
+### Week 10
+Progress: 
+1. We used Javafx to design the GUI to insert the input and run the game
+
+Issues encountered and solution: 
+1. None
+
+***
+
+### Week 11
+Progress: 
+1. We tired to create lines in GUI.
+2. We plan to create new window to draw the line after click the button.
+
+
+Issues encountered and solution: 
+1. We need to figure out how to run the drawLine method in thread.
+
+***
+
+### Week 12
+Progress: 
+1. The issues faced on last week still haven't solved yet. 
+2. Set a time to brainstorm how to solve the current problem.
+
+Issues encountered and solution: 
+1. We need to figure out how to draw the line after the edge has been created.
+
+
