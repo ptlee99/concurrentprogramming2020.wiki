@@ -63,3 +63,17 @@ none
 
 **Solutions:** 
 none
+
+***
+### Date: **Week 11**
+Progress:
+1. Meeting with Lee to discuss about the solution to fix the long float number in the Points class.
+2. Waiting the progress feedback from other team members.
+
+**Issues encountered and solution:**
+
+**Issues:** 
+none
+
+**Solutions:** 
+none
