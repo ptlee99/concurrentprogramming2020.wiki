@@ -15,6 +15,8 @@ We have designed our program by using the Flow Chart and Class Diagram.
 <p>More details refer to: [PDF](https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/class diagram.pdf)</p>
 
 ## UI Design
-<p>The class diagram indicate how the program code designed. </p>
-<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/huei/imagedesign/UI.png" width="100%">
+<p>The UI design to insert the inputs we want</p>
+<img src="https://github.com/ptlee99/concurrentprogramming2020/blob/huei/imagedesign/UI.png" width="60%">
+
+
 <p>More details refer to: [PDF](https://github.com/ptlee99/concurrentprogramming2020/blob/master/imagedesign/class diagram.pdf)</p>
