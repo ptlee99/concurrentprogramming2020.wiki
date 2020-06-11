@@ -52,5 +52,34 @@ Issue 3: Data Type for HashSet
 
 Issue 4: Long Float number
 - The randomly generated float number is too long, needs to round it into 2 decimal places.
-- Solution: 
 
+-------------------------------------------------------------
+Week: **Week 10**
+
+Progress:
+1. Continue to find the solution for Issue 4 last week.
+2. Follow up the program code with other members.
+3. There are some problems during the meeting, update the program code to fix the problem. 
+4. Demonstrate and explain the program code/ flow. 
+
+Issues encountered and solution:
+Issue 4: Long Float number
+"
+x = rand.nextFloat()*MAX_X;
+x = (float)(Math.round(x*100.0)/100.0);
+"
+Tested with several test cases. Program code stated above able to produces the expected result (rounded to 2 decimal places). However, if the Max and Min range for the X variable is small, it will cause an error where some of the generated random number is looks the same. Example below may explain the situation:
+Generated number without rounded function : (0.1836121, 0.1644879)
+Generated number with rounded function: (0.20, 0.20)
+Currently solution is continue the progress (building GUI/Interface) without the rounded function or put a wide range of the Max and Min. 
+
+-------------------------------------------------------------
+Week: **Week 11**
+
+Progress:
+1. Meeting with Mahirah to discuss about the solution to fix Issue 4.
+2. Waiting the progress feedback from other team members. 
+
+Issues encountered and solution:
+Issue 4: Long Float number
+Suggested solution: Use double datatype and test again. (Not tested yet).
