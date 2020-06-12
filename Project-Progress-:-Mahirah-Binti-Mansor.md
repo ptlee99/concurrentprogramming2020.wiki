@@ -77,3 +77,17 @@ none
 
 **Solutions:** 
 none
+
+***
+
+### Date: **Week 12**
+Progress:
+1. Waiting the progress feedback from other team members.
+
+**Issues encountered and solution:**
+
+**Issues:** 
+none
+
+**Solutions:** 
+none
