@@ -5,3 +5,6 @@ URL link: https://github.com/ptlee99/concurrentprogramming2020/blob/master/short
 
 **Video 2**: Short video on current progress. (last updated on 11/6/2020)<br>
 URL link: https://github.com/ptlee99/concurrentprogramming2020/blob/master/shortvideo/short_intro_video_github.mp4
+
+**Video 3**: Short video on partially done code. (Last updated on 13/6/2020)<br>
+URL link: https://github.com/ptlee99/concurrentprogramming2020/blob/master/shortvideo/Partial_code_demo_2.mp4
