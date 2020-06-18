@@ -3,6 +3,8 @@ Project Progress Report
 Progress:
 1. Brainstorming with other team members to understand the question, plan the project, and distribute the task.
 
+***
+
 *Week 8*
 Progress:
 1. Discuss with Puong Huei on how to draw the flow chart.
@@ -12,10 +14,14 @@ Issues encountered and solution:
 1. Issue: Do not sure on how to show the threading process in the flowchart.
    Solution: Separate the threading process into a subprocess and draw it in another flowchart.
 
+***
+
 *Week 9*
 Progress:
 1. Improve the flowchart after discuss with other team members.
 2. Research for suitable methods to create the UI for this project.
+
+***
 
 *Week 10*
 Progress:
@@ -26,10 +32,39 @@ Issues encountered and solution:
 1. Issue: Do not familiar with JavaFX
    Solution: Search for tutorials online.
 
+***
+
 *Week 11*
 Progress:
 1. Discuss with Puong Huei on the java application.
 2. Have a meeting with other members on the coding part for the project.
+3. Come out with the GUI for the first page of the application.
+
+Issues encountered and solution:
+1. Issue: We face the problem on drawing lines using JavaFX
+   Solution: Search for tutorials online.
+2. Issue: We have the problem to display the result on another window
+   Solution: Search for tutorials online.
+
+***
 
 *Week 12*
 Progress:
+1. Still researching on drawing the lines using JavaFX
+2. Still trying to display the result on another window
+
+Issues encountered and solution:
+1. Issue: We face the problem on drawing lines using JavaFX
+   Solution: Search for tutorials online.
+2. Issue: We have the problem to display the result on another window
+   Solution: We create a class to store the start window and another class for the result window. We add an event listener to the "Start Game" button. Once the user clicks on the button, it will change to the result window. The result from the start window is passed to the result window as a parameter.
+
+***
+
+*Week 13*
+Progress:
+1. We successful display the result on another window using JavaFX
+
+Issues encountered and solution:
+1. Issue: The number of edges for each player does not be stored into an array because this process happens before the player create the edges
+   Solution: Using Callable instead of Runnable to execute the thread. The result from each Callable is stored into a Future list
