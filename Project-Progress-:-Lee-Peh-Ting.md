@@ -83,3 +83,14 @@ Progress:
 Issues encountered and solution:
 Issue 4: Long Float number
 Suggested solution: Use double datatype and test again. (Not tested yet).
+
+-------------------------------------------------------------
+Week: **Week 13**
+
+Progress:
+1. Meeting with YingShan and discuss the current progress and problems.
+2. Update the code for the ResultGUI.
+
+Issues encountered and solution:
+Issue 5: Every element in a window (Label, Button, etc) stack together, the interface is unreadable.
+Suggested solution: StackPane is used. Change the StackPane to GridPane.
