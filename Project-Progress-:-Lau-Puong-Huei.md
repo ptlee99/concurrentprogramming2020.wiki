@@ -50,8 +50,11 @@ Progress:
 2. We plan to create new window to draw the line after click the button.
 
 
-Issues encountered and solution: 
-1. We need to figure out how to run the drawLine method in thread.
+Issues: 
+1. We need to figure out how to draw the line.
+
+Solution:
+1. We use the Javafx Line class to draw the line.
 
 ***
 
@@ -60,7 +63,35 @@ Progress:
 1. The issues faced on last week still haven't solved yet. 
 2. Set a time to brainstorm how to solve the current problem.
 
-Issues encountered and solution: 
+Issues: 
 1. We need to figure out how to draw the line after the edge has been created.
 
+Solution:
+1. Not found any solution.
+
+***
+
+### Week 13
+Progress: 
+1. The issues faced on last week still haven't solved yet. 
+2. Set a time to brainstorm how to solve the current problem.
+3. Create validation class to validate the input.
+4. Modified the GUI to combine the visualization of end results and drawing edges together in one window.
+
+Issues: 
+1. We need to figure out how to draw the line after the edge has been created.
+
+Solution:
+1. Pei Ting has found the solution by created a new class EdgeList and use Future class to return the total result 
+Then, extract the result to draw line.
+
+***
+
+### Week 14
+Progress: 
+1. Finish the report
+2. Record the video
+
+Issues encountered and solution: 
+1. None
 
