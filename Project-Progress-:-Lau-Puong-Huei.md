@@ -66,7 +66,7 @@ Issues#4 We need to figure out how to draw the line after the edge has been crea
 
 ### Week 14
 Progress: 
-Finish the report and record the video.
+Update the report and record the video.
 
 Issues encountered and solution: 
 None
