@@ -63,8 +63,11 @@ Issues encountered and solution:
 
 *Week 13*
 Progress:
-1. We successful display the result on another window using JavaFX
+1. Meeting with Peh Ting on the issue to display the result on another window
+2. We successful display the result on another window using JavaFX
 
 Issues encountered and solution:
 1. Issue: The number of edges for each player does not be stored into an array because this process happens before the player create the edges
    Solution: Using Callable instead of Runnable to execute the thread. The result from each Callable is stored into a Future list
+2. Issue: Problem of drawing lines using JavaFx
+   Solution: 
