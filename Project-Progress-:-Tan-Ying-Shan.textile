@@ -70,4 +70,4 @@ Issues encountered and solution:
 1. Issue: The number of edges for each player does not be stored into an array because this process happens before the player create the edges
    Solution: Using Callable instead of Runnable to execute the thread. The result from each Callable is stored into a Future list
 2. Issue: Problem of drawing lines using JavaFx
-   Solution: 
+   Solution: The teammate has found a solution to this issue. She used Java line library to draw the lines and color the lines with different colors for different players.
