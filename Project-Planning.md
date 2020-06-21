@@ -101,7 +101,7 @@ Project Planning
  <td></td>
  <td>/</td>
  <td>/</td>
- <td></td>
+ <td>/</td>
  <td></td>
  <td></td>
  <td></td>
@@ -114,9 +114,9 @@ Project Planning
  <td></td>
  <td></td>
  <td></td>
+ <td></td>
  <td>/</td>
- <td></td>
- <td></td>
+ <td>/</td>
  <td></td>
 </tr>
 <tr>
