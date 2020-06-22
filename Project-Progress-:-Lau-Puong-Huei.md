@@ -57,7 +57,7 @@ Issues#3 We need to figure out how to draw the line after the edge has been crea
 
 ### Week 13
 Progress: 
-The issues faced on last week still haven't solved yet.  Set a time to brainstorm how to solve the current problem. Create validation class to validate the input. Modified the GUI to combine the visualization of end results and drawing edges together in one window.
+The issues faced on last week still haven't solved yet.  Set a time to brainstorm how to solve the current problem. Create validation class to validate the input. Modified the GUI to combine the visualization of end results and drawing edges together in one window. Update the class diagram as new class has been created to fulfill the need.
 
 Issues encountered and solution: 
 Issues#4 We need to figure out how to draw the line after the edge has been created. Solution#3 Teammate has found the solution by created a new class EdgeList and using Callable instead of Runnable to execute the thread. The result from each Callable is stored into a Future list and can be use to show the overall result and draw the line.
