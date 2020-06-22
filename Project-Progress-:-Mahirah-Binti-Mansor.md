@@ -91,3 +91,17 @@ none
 
 **Solutions:** 
 none
+
+***
+### Date: **Week 13**
+Progress:
+1. View the completed code.
+2. Discuss with Lee on how to distinguish players' edges.
+
+**Issues encountered and solution:**
+
+**Issues:** 
+1. Unsure how to set the colors to different players.
+
+**Solutions:** 
+1. Use random to generate random colors for each players' edges.
