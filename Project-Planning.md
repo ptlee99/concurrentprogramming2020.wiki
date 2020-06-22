@@ -139,3 +139,7 @@ Project Planning
 1. Week 9 - Interim assessments through wiki
 2. Week 12 - Interim assessments through wiki
 3. Week 14 - Final assessment (due on 23 June 2020)
+
+### Task Distribution Plan:
+1. Logic parts: Mahirah Binti Mansor and Lee Peh Ting
+2. GUI parts: Lau Puong Huei and Tan Ying Shan 
