@@ -83,7 +83,7 @@ Progress:
 Issues encountered and solution:
 Issue 4: Long Float number
 Suggested solution: Use double datatype and test again. (Not tested yet).
-Solution: 
+Solution: x = (float)(Math.round(x*100.0)/300.0);
 
 -------------------------------------------------------------
 Week: **Week 13**
