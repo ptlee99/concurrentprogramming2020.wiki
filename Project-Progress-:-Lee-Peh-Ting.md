@@ -83,6 +83,7 @@ Progress:
 Issues encountered and solution:
 Issue 4: Long Float number
 Suggested solution: Use double datatype and test again. (Not tested yet).
+Solution: 
 
 -------------------------------------------------------------
 Week: **Week 13**
@@ -90,7 +91,17 @@ Week: **Week 13**
 Progress:
 1. Meeting with YingShan and discuss the current progress and problems.
 2. Update the code for the ResultGUI.
+3. Program the Drawing progress of the threads. 
 
 Issues encountered and solution:
 Issue 5: Every element in a window (Label, Button, etc) stack together, the interface is unreadable.
-Suggested solution: StackPane is used. Change the StackPane to GridPane.
+Solution: StackPane is used. Change the StackPane to GridPane.
+
+Issue 6: Cannot differentiate the threads.
+Solution: Use Random to generate a random number for RGB. Colored the stroke for each player. 
+
+-------------------------------------------------------------
+Week: **Week 14**
+
+Progress:
+1. Meeting with team members. Final touch up. 
