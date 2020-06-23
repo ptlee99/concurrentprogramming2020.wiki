@@ -97,6 +97,7 @@ none
 Progress:
 1. View the completed code.
 2. Discuss with Lee on how to distinguish players' edges.
+3. Record part of the submission video and submit to the group leader for editing.
 
 **Issues encountered and solution:**
 
