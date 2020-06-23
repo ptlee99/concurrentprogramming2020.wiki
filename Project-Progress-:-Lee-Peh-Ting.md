@@ -34,6 +34,7 @@ Progress:
 3. Scanner and generate random points in main program.
 4. Complete the GameTimer class.
 5. Update Class Diagram.
+6. Complete the Coordinate class.
 
 Issues encountered and solution:
 Issues 1: HashSet 
