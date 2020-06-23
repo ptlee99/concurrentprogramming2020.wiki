@@ -106,3 +106,38 @@ Prepared by: Mahirah binti Mansor
 * Q&A about the code execution and flow
 
 Prepared by: Mahirah binti Mansor
+
+***
+
+**Meeting Minutes**
+<table>
+     <tr>
+          <th>Date</th>
+          <td>22/06/2020</td>
+     </tr>
+     <tr>
+          <th>Start Time</th>
+          <td>2.30 p.m.</td>
+     </tr>
+     <tr>
+          <th>End Time</th>
+          <td>3.00 p.m.</td>
+     </tr>
+     <tr>
+          <th>Venue</th>
+          <td>WhatsApp Group Call</td>
+     </tr>
+</table>
+
+**Participants:**
+* Lau Puong Huei
+* Lee Peh Ting
+* Tan Ying Shan
+* Mahirah binti Mansor
+
+**Agenda:**
+* Discuss about the content of video to submit
+* Assign parts to group members to record
+* Determine video submission time to the group leader
+
+Prepared by: Mahirah binti Mansor
